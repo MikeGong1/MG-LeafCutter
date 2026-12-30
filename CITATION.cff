@@ -4,9 +4,9 @@ message: |
   Li et al. Annotation-free quantification of RNA splicing using LeafCutter. Nature Genetics, 2018.
   https://doi.org/10.1038/s41588-017-0004-9
 type: software
-title: "MGLeafCutter"
+title: "MG-LeafCutter"
 authors:
   - name: "MikeGong1"
-repository-code: "https://github.com/MikeGong1/MGLeafCutter"
-commit: "7fc8548193ece1e13977b97844e07fe35a5387fd"
-url: "https://github.com/MikeGong1/MGLeafCutter/tree/7fc8548193ece1e13977b97844e07fe35a5387fd"
+repository-code: "https://github.com/MikeGong1/MG-LeafCutter"
+version: "1.0.0"
+url: "https://github.com/MikeGong1/MG-LeafCutter/releases/tag/v1.0.0"

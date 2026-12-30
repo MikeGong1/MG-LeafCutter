@@ -1,4 +1,4 @@
-# MGLeafCutter
+# MG-LeafCutter
 
 Add native junction indexing and blockwise phenotype processing
 
